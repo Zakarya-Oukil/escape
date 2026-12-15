@@ -1,0 +1,10 @@
+/* The stage scales as a unit. Keep the text inside the left half. */
+.slide:not(.dim):not(.cover) .copy {
+  width: 812px;
+  font-size: 33px;
+  line-height: 1.23;
+}
+.slide:not(.dim) h2 { font-size: 82px; }
+.slide:not(.dim) h3 { font-size: 36px; margin-bottom: 6px; }
+.slide:not(.dim) .point { margin-bottom: 14px; }
+.cover .copy p { font-size: 46px; }
